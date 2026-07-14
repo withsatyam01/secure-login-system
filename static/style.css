@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #111827, #1e3a8a);
+    color: #111827;
+}
+
+.page-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 470px;
+    padding: 34px;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
+}
+
+.brand {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.brand-icon {
+    font-size: 44px;
+}
+
+.brand h1 {
+    margin: 12px 0 6px;
+    font-size: 27px;
+}
+
+.brand p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.auth-form h2,
+.dashboard h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.auth-form label {
+    display: block;
+    margin: 16px 0 7px;
+    font-weight: 600;
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+}
+
+.auth-form input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 13px;
+    border: 0;
+    border-radius: 9px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.form-link {
+    margin-bottom: 0;
+    text-align: center;
+    color: #64748b;
+}
+
+.form-link a {
+    color: #2563eb;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.password-help {
+    margin: 7px 0 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.messages {
+    margin-bottom: 20px;
+}
+
+.message {
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.message.error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.message.success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.dashboard {
+    text-align: center;
+}
+
+.success-icon {
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 18px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #dcfce7;
+    color: #16a34a;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.account-information {
+    margin-top: 25px;
+    padding: 18px;
+    border-radius: 10px;
+    background: #f8fafc;
+    text-align: left;
+}
+
+.logout-button {
+    background: #dc2626;
+}

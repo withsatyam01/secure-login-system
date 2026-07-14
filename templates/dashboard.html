@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard | Secure Login{% endblock %}
+
+{% block content %}
+<div class="dashboard">
+    <div class="success-icon">✓</div>
+
+    <h2>Login Successful</h2>
+
+    <p class="welcome-text">
+        Welcome, <strong>{{ name }}</strong>
+    </p>
+
+    <div class="account-information">
+        <p>
+            <span>Email</span>
+            {{ email }}
+        </p>
+
+        <p>
+            <span>Session</span>
+            Active and protected
+        </p>
+
+        <p>
+            <span>Password storage</span>
+            Securely hashed
+        </p>
+    </div>
+
+    <form method="POST" action="{{ url_for('logout') }}">
+        <button type="submit" class="logout-button">
+            Log Out
+        </button>
+    </form>
+</div>
+{% endblock %}
